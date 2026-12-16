@@ -232,14 +232,6 @@
     "headshot": "https://assets.leaguestat.com/ahl/240x240/7822.jpg"
   },
   {
-    "full_name": "Henry Brzustewicz",
-    "position": "D",
-    "birth_year": 2007,
-    "jersey_number": 68,
-    "profile_url": "https://theahl.com/player/10711",
-    "headshot": "https://assets.leaguestat.com/ahl/240x240/10711.jpg"
-  },
-  {
     "full_name": "Nikita Novikov",
     "position": "D",
     "birth_year": 2003,
@@ -278,6 +270,14 @@
     "jersey_number": 14,
     "profile_url": "https://theahl.com/player/10997",
     "headshot": "https://assets.leaguestat.com/ahl/240x240/10997.jpg"
+  },
+  {
+    "full_name": "Henry Brzustewicz",
+    "position": "D",
+    "birth_year": 2007,
+    "jersey_number": 68,
+    "profile_url": "https://theahl.com/player/10711",
+    "headshot": "https://assets.leaguestat.com/ahl/240x240/10711.jpg"
   },
   {
     "full_name": "Parker Berge",
