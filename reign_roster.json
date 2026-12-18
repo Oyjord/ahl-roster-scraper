@@ -136,6 +136,14 @@
     "headshot": "https://assets.leaguestat.com/ahl/240x240/9241.jpg"
   },
   {
+    "full_name": "John Parker-Jones",
+    "position": "F",
+    "birth_year": 2000,
+    "jersey_number": 95,
+    "profile_url": "https://theahl.com/player/9517",
+    "headshot": "https://assets.leaguestat.com/ahl/240x240/9517.jpg"
+  },
+  {
     "full_name": "Glenn Gawdin",
     "position": "F",
     "birth_year": 1997,
@@ -174,14 +182,6 @@
     "jersey_number": 91,
     "profile_url": "https://theahl.com/player/7362",
     "headshot": "https://assets.leaguestat.com/ahl/240x240/7362.jpg"
-  },
-  {
-    "full_name": "John Parker-Jones",
-    "position": "F",
-    "birth_year": 2000,
-    "jersey_number": 95,
-    "profile_url": "https://theahl.com/player/9517",
-    "headshot": "https://assets.leaguestat.com/ahl/240x240/9517.jpg"
   },
   {
     "full_name": "Kirill Kirsanov",
