@@ -40,6 +40,14 @@
     "headshot": "https://assets.leaguestat.com/ahl/240x240/10705.jpg"
   },
   {
+    "full_name": "Glenn Gawdin",
+    "position": "F",
+    "birth_year": 1997,
+    "jersey_number": 21,
+    "profile_url": "https://theahl.com/player/6784",
+    "headshot": "https://assets.leaguestat.com/ahl/240x240/6784.jpg"
+  },
+  {
     "full_name": "Kaleb Lawrence",
     "position": "F",
     "birth_year": 2003,
@@ -142,14 +150,6 @@
     "jersey_number": 95,
     "profile_url": "https://theahl.com/player/9517",
     "headshot": "https://assets.leaguestat.com/ahl/240x240/9517.jpg"
-  },
-  {
-    "full_name": "Glenn Gawdin",
-    "position": "F",
-    "birth_year": 1997,
-    "jersey_number": 21,
-    "profile_url": "https://theahl.com/player/6784",
-    "headshot": "https://assets.leaguestat.com/ahl/240x240/6784.jpg"
   },
   {
     "full_name": "Andre Lee",
