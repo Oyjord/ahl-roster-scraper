@@ -64,14 +64,6 @@
     "headshot": "https://assets.leaguestat.com/ahl/240x240/5592.jpg"
   },
   {
-    "full_name": "Kenta Isogai",
-    "position": "F",
-    "birth_year": 2004,
-    "jersey_number": 46,
-    "profile_url": "https://theahl.com/player/10703",
-    "headshot": "https://assets.leaguestat.com/ahl/240x240/10703.jpg"
-  },
-  {
     "full_name": "Jack Hughes",
     "position": "F",
     "birth_year": 2003,
@@ -160,6 +152,14 @@
     "headshot": "https://assets.leaguestat.com/ahl/240x240/11021.jpg"
   },
   {
+    "full_name": "Kenta Isogai",
+    "position": "F",
+    "birth_year": 2004,
+    "jersey_number": 46,
+    "profile_url": "https://theahl.com/player/10703",
+    "headshot": "https://assets.leaguestat.com/ahl/240x240/10703.jpg"
+  },
+  {
     "full_name": "Keaton Mastrodonato",
     "position": "F",
     "birth_year": 1999,
@@ -192,6 +192,14 @@
     "headshot": "https://assets.leaguestat.com/ahl/240x240/5478.jpg"
   },
   {
+    "full_name": "Michael Mastrodomenico",
+    "position": "D",
+    "birth_year": 2004,
+    "jersey_number": 14,
+    "profile_url": "https://theahl.com/player/10997",
+    "headshot": "https://assets.leaguestat.com/ahl/240x240/10997.jpg"
+  },
+  {
     "full_name": "Angus Booth",
     "position": "D",
     "birth_year": 2004,
@@ -214,14 +222,6 @@
     "jersey_number": 45,
     "profile_url": "https://theahl.com/player/10125",
     "headshot": "https://assets.leaguestat.com/ahl/240x240/10125.jpg"
-  },
-  {
-    "full_name": "Jakub Dvořák",
-    "position": "D",
-    "birth_year": 2005,
-    "jersey_number": 55,
-    "profile_url": "https://theahl.com/player/10199",
-    "headshot": "https://assets.leaguestat.com/ahl/240x240/10199.jpg"
   },
   {
     "full_name": "Samuel Bolduc",
@@ -256,20 +256,20 @@
     "headshot": "https://assets.leaguestat.com/ahl/240x240/10616.jpg"
   },
   {
-    "full_name": "Michael Mastrodomenico",
-    "position": "D",
-    "birth_year": 2004,
-    "jersey_number": 14,
-    "profile_url": "https://theahl.com/player/10997",
-    "headshot": "https://assets.leaguestat.com/ahl/240x240/10997.jpg"
-  },
-  {
     "full_name": "Kirill Kirsanov",
     "position": "D",
     "birth_year": 2002,
     "jersey_number": 19,
     "profile_url": "https://theahl.com/player/10712",
     "headshot": "https://assets.leaguestat.com/ahl/240x240/10712.jpg"
+  },
+  {
+    "full_name": "Jakub Dvořák",
+    "position": "D",
+    "birth_year": 2005,
+    "jersey_number": 55,
+    "profile_url": "https://theahl.com/player/10199",
+    "headshot": "https://assets.leaguestat.com/ahl/240x240/10199.jpg"
   },
   {
     "full_name": "Henry Brzustewicz",
